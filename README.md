@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0035-search-insert-position](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0036-valid-sudoku) |
+| [0088-merge-sorted-array](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0088-merge-sorted-array) |
 ## Binary Search
 |  |
 | ------- |
@@ -18,4 +19,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0036-valid-sudoku) |
+## Two Pointers
+|  |
+| ------- |
+| [0088-merge-sorted-array](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0088-merge-sorted-array) |
+## Sorting
+|  |
+| ------- |
+| [0088-merge-sorted-array](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0088-merge-sorted-array) |
 <!---LeetCode Topics End-->
