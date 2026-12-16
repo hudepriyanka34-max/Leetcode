@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0268-missing-number) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/hudepriyanka34-max/Leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Binary Search
 |  |
 | ------- |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/hudepriyanka34-max/Leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Divide and Conquer
 |  |
 | ------- |
