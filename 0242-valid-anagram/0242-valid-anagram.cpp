@@ -1,16 +1,22 @@
 class Solution {
 public:
     bool isAnagram(string s, string t) {
-        if(s.length() != t.length()) {
+        if(s.length() != t.length()){
             return false;
         }
-
-        sort(s.begin(),s.end());
-        sort(t.begin(),t.end());
-
-        if(s == t){
-            return true;
+        unordered_map<int , int >mp;
+        for(char i : s){
+            mp[i-'a']++;
         }
-        return false;
+        for(char j: t ){
+            mp[j-'a']--;
+        }
+
+        for(auto k: mp){
+            if(k.second != 0){
+                return false;
+            }
+        }
+        return true;
     }
 };
