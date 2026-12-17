@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0268-missing-number) |
+| [0283-move-zeroes](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0283-move-zeroes) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/hudepriyanka34-max/Leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/hudepriyanka34-max/Leetcode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Binary Search
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0088-merge-sorted-array](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0283-move-zeroes) |
 ## Sorting
 |  |
 | ------- |
