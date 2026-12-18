@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0414-third-maximum-number) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/hudepriyanka34-max/Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/hudepriyanka34-max/Leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/hudepriyanka34-max/Leetcode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Binary Search
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/hudepriyanka34-max/Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/hudepriyanka34-max/Leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Divide and Conquer
 |  |
@@ -88,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0238-product-of-array-except-self) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/hudepriyanka34-max/Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## String
 |  |
 | ------- |
@@ -117,4 +120,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0209-minimum-size-subarray-sum) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/hudepriyanka34-max/Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
