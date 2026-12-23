@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0035-search-insert-position](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0036-valid-sudoku) |
+| [0049-group-anagrams](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0053-maximum-subarray) |
 | [0088-merge-sorted-array](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0036-valid-sudoku](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0036-valid-sudoku) |
+| [0049-group-anagrams](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0242-valid-anagram) |
@@ -65,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0217-contains-duplicate) |
@@ -117,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0014-longest-common-prefix](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0049-group-anagrams](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0242-valid-anagram) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/hudepriyanka34-max/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## String Matching
