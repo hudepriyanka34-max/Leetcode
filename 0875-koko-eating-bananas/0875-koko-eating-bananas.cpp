@@ -15,10 +15,7 @@ public:
         int start = 1;
         int end = 0;
 
-        for(int i = 0; i < piles.size(); i++) {
-            end = max(end, piles[i]);
-        }
-
+        end = *max_element(piles.begin(), piles.end());
         int ans = end;
 
         while(start <= end) {
