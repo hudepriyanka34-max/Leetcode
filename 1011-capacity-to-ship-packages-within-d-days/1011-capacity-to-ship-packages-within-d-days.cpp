@@ -21,13 +21,8 @@ public:
 
     int shipWithinDays(vector<int>& weights, int days) {
 
-        int start = 0;
-        int end = 0;
-
-        for(int i = 0; i < weights.size(); i++) {
-            start = max(start, weights[i]);
-            end += weights[i];
-        }
+        int start = *max_element(weights.begin(),weights.end());
+        int end = accumulate(weights.begin(),weights.end(),0);
 
         int ans = end;
 
