@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/hudepriyanka34-max/Leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1480-running-sum-of-1d-array](https://github.com/hudepriyanka34-max/Leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/hudepriyanka34-max/Leetcode/tree/master/1672-richest-customer-wealth) |
+| [1920-build-array-from-permutation](https://github.com/hudepriyanka34-max/Leetcode/tree/master/1920-build-array-from-permutation) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/hudepriyanka34-max/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/hudepriyanka34-max/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/hudepriyanka34-max/Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
@@ -197,4 +198,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0141-linked-list-cycle) |
+## Simulation
+|  |
+| ------- |
+| [1920-build-array-from-permutation](https://github.com/hudepriyanka34-max/Leetcode/tree/master/1920-build-array-from-permutation) |
 <!---LeetCode Topics End-->
