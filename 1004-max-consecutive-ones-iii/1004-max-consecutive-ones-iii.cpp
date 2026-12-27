@@ -11,7 +11,7 @@ public:
                 zero++;
             }
 
-            while(zero > k){
+            if(zero > k){
                 if(nums[left]==0){
                     zero--;
                 }
