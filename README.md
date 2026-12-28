@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0424-longest-repeating-character-replacement](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0424-longest-repeating-character-replacement) |
 ## Matrix
 |  |
 | ------- |
@@ -142,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0049-group-anagrams](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0242-valid-anagram) |
+| [0424-longest-repeating-character-replacement](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/hudepriyanka34-max/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## String Matching
 |  |
@@ -168,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0209-minimum-size-subarray-sum) |
+| [0424-longest-repeating-character-replacement](https://github.com/hudepriyanka34-max/Leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [1004-max-consecutive-ones-iii](https://github.com/hudepriyanka34-max/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 ## Li Chao Tree
 |  |
