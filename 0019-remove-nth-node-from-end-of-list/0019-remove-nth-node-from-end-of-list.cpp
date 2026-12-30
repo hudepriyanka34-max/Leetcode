@@ -15,18 +15,18 @@ public:
         ListNode* fast = head;
         ListNode* slow = head;
 
-        for(int i = 0; i < n; i++) {
+        while(n--) {
             fast = fast->next;
         }
 
-        if(fast == NULL) {
+        if(!fast) {
             ListNode* del = head;
             head = head->next;
             delete del;
             return head;
         }
 
-        while(fast->next != NULL) {
+        while(fast->next) {
             fast = fast->next;
             slow = slow->next;
         }
